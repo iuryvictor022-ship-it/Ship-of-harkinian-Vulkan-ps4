@@ -35,7 +35,7 @@ A click of the touchpad opens and closes the settings menu. The default button l
 
 ## Mods and texture packs
 
-For a Portuguese setup and compatibility note focused on enhanced textures and PS4 limits, see [docs/TEXTURAS-APRIMORADAS-PT-BR.md](docs/TEXTURAS-APRIMORADAS-PT-BR.md).
+For a Portuguese setup and compatibility note focused on enhanced textures and PS4 limits, see [docs/TEXTURAS-APRIMORADAS-PT-BR.md](docs/TEXTURAS-APRIMORADAS-PT-BR.md). For the Brazilian Portuguese localization status, see [docs/PORTUGUES-BR-ANALISE.md](docs/PORTUGUES-BR-ANALISE.md).
 
 Put `.o2r` or `.otr` files in `/data/sohvk/mods/`. They are enabled on the next start, and their order is set in **Settings > Mod Menu**.
 
